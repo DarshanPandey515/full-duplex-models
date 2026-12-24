@@ -1,0 +1,1 @@
+from duplex_try.main import main
